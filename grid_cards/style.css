@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+
+*{margin: 0;padding: 0;box-sizing: border-box;}
+
+body{font-family: "Science Gothic";
+    background: url(./img/pexels-markusspiske-1679602.jpg) no-repeat fixed;
+    background-size: cover;
+}
+
+img{
+    width: 100%;
+}
+
+header{
+    padding: min(2rem, 10vh);
+    background: rgba(7, 35,77,1);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    letter-spacing: 10px;
+    color: #ffc;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px 3px rgba(7, 35,77, 1);
+    text-shadow: 2px 2px 2px #000;
+}
+
+main{
+    padding: 2rem;
+}
+
+.first{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: min(1rem, 10vw);
+    margin: 0 auto;
+}
+article{
+    text-align: justify;
+    background: rgba(10, 10, 10, .7);
+}
+
+.body{
+    padding: 1rem;
+    color: white;
+}
+
+/*Második szekció*/
+
+
+.second{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: min(1rem, 10vh);
+    margin: 0 auto;
+    padding: 1rem 0;
+    max-width: 75%;
+    line-height: 2;
+}
+
+.second article:first-child{
+    grid-column: 1 / 2;
+    grid-row: span 2;
+    align-content: center;
+}
+
+
+
+@media (max-width:700px) {
+    .first{
+        grid-template-columns: 1fr;
+    }
+    .second{
+        grid-template-columns: 1fr;
+    }
+}
